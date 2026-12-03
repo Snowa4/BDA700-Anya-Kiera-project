@@ -2,9 +2,8 @@ import streamlit as st
 import pandas as pd
 import joblib
 
-model = joblib.load("classification-project\classification_model (1).joblib")
+model = joblib.load("classification_model (2).joblib")
 
-st.title("Heart Disease Prediction")
 st.write(
     "Enter patient info below to generate "
     "a machine learning prediction.")

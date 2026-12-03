@@ -1,5 +1,5 @@
-pandas
-numpy
-matplotlib
-joblib
-scikit-learn
+Python: 3.13.18
+Scikit-learn: 1.6.1
+Pandas: 2.2.3
+NumPy: 2.4.6
+Joblib: 1.6.0
